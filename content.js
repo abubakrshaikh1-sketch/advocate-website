@@ -6,7 +6,7 @@ const SITE = {
   name: "Adv. Salam M. Bagloor",
   degrees: "B.A., LL.B., M.S.W., D.M.C.J.",
   designation: "Advocate, Solapur, Maharashtra",
-  fields: "Civil law, property documentation and registration-related work",
+  fields: "Civil Law, Property Documentation and Registration-Related Work",
 
   // Kept off because Bar Council Rule 36 restricts promotional wording.
   // Supplied text: "Justice with Expertise, Trust with Salam Bagloor."
