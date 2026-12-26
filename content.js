@@ -12,7 +12,7 @@ const SITE = {
   // Supplied text: "Justice with Expertise, Trust with Salam Bagloor."
   tagline: "",
 
-  photo: "images/Profile Image.jpeg"
+  photo: "images/Profile Image.jpeg",
 
   // Contact
   phone: "+91 98600 94596",
