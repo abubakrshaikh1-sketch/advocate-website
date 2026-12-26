@@ -12,11 +12,11 @@ const SITE = {
   // Supplied text: "Justice with Expertise, Trust with Salam Bagloor."
   tagline: "",
 
-  photo: "",            // for example "images/portrait.jpg"
+  photo: "images/Profile Image.jpeg"
 
   // Contact
-  phone: "",            // for example "+91 98xxx xxxxx"
-  whatsapp: "",         // digits only with country code, for example "9198xxxxxxxx"
+  phone: "+91 98600 94596",
+  whatsapp: "+91 98600 94596",
   email: "salambagloor@gmail.com",
   address: "Shop No. 110, First Floor, Darus-Salam Apartment, Sidheshwar Peth, Solapur – 413002, Maharashtra, India",
   mapSearch: "Darus-Salam Apartment, Sidheshwar Peth, Solapur 413002, Maharashtra",
